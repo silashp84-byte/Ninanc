@@ -1,0 +1,5 @@
+{
+  "name": "Breakout Insight Pro",
+  "description": "An advanced financial analysis tool that uses Gemini AI and Google Search grounding to detect price breakouts in stocks and cryptocurrencies, following specific technical analysis rules.",
+  "requestFramePermissions": []
+}
